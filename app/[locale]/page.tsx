@@ -3,6 +3,7 @@
 import dynamic from 'next/dynamic'
 import Navigation from '@/components/Navigation'
 import HeroBanner from '@/components/HeroBanner'
+import SinglesSection from '@/components/SinglesSection'
 import AboutSection from '@/components/AboutSection'
 
 // Lazy load below-fold components for better performance
@@ -10,9 +11,6 @@ const VisionariesSection = dynamic(() => import('@/components/VisionariesSection
   loading: () => <div className="min-h-screen" />,
 })
 const BandStorySection = dynamic(() => import('@/components/BandStorySection'), {
-  loading: () => <div className="min-h-screen" />,
-})
-const SinglesSection = dynamic(() => import('@/components/SinglesSection'), {
   loading: () => <div className="min-h-screen" />,
 })
 const ListenSection = dynamic(() => import('@/components/ListenSection'), {
@@ -30,10 +28,10 @@ export default function Home() {
     <main className="relative">
       <Navigation />
       <HeroBanner />
+      <SinglesSection />
       <AboutSection />
       <VisionariesSection />
       <BandStorySection />
-      <SinglesSection />
       <ListenSection />
       <DonateSection />
       <Footer />

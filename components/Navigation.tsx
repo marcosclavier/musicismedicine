@@ -34,10 +34,10 @@ export default function Navigation() {
 
   const navLinks = [
     { to: 'hero', label: t('home') },
+    { to: 'singles', label: t('singles') },
     { to: 'about', label: t('about') },
     { to: 'visionaries', label: t('visionaries') },
     { to: 'band-story', label: t('bandStory') },
-    { to: 'singles', label: t('singles') },
     { to: 'listen', label: t('listen') },
     { to: 'donate', label: t('donate') },
   ]
